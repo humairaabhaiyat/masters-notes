@@ -1,0 +1,2 @@
+## Trust
+- To foster trust in rs explain to users on how their profile influences the recommendations, this increases transparency and knowledge involved in decision making process [[Recommender System for University Degree Selection.pdf#page=12&selection=25,20,27,27|in]] [[Recommender system for university degree selection]]  

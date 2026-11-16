@@ -15,8 +15,8 @@
 
 ## Factors use in past rs research 
 
-| Factor           | Category            | Include in my rs               | Reason for exclusion                                                                            |
-| ---------------- | ------------------- | ------------------------------ | ----------------------------------------------------------------------------------------------- |
-| Academic results | Academic background | <font color="#ff0000">X</font> | Recommending south african courses. Cannot get this data due to Popia concerns from university  |
-|                  |                     |                                |                                                                                                 |
+| Factor           | Category                  | Include in my rs               | Reason for exclusion                                                                                                           |
+| ---------------- | ------------------------- | ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------ |
+| Academic results | Academic background       | <font color="#ff0000">X</font> | Recommending south african courses. Cannot get this data due to Popia concerns from university                                 |
+| Cost of programs | SocioEconomic - financial | -                              | Might include if can get the cost based on university BUT this means now you have to recommend the course with the university  |
 
