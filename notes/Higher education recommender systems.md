@@ -1,10 +1,15 @@
 ## Application of recommender systems in education
+- rs in education has offered personalised and intelligent guidance [[CoDeRS a computing degree program recommender system using machine learning algorithms.pdf#page=4&selection=51,4,55,8|in]] [[CoDeRS a computing degree program recommender system using machine learning algorithms]]
 - university enrolment -> proposed programs based on student interests  [[Recommender System for University Degree Selection.pdf#page=4&selection=32,25,33,61|in]] [[Recommender system for university degree selection]]
-
+- Career guidance rs and degree rs [[CoDeRS a computing degree program recommender system using machine learning algorithms.pdf#page=4&selection=64,1,94,46|in]] [[CoDeRS a computing degree program recommender system using machine learning algorithms]]
 
 ## Factors used in recommendations
 - if student enrol in similar courses and student A receive a good grade likely student B will also receive a good grade, However does not consider  academic behaviours [[Recommender System for University Degree Selection.pdf#page=4&selection=62,37,65,16|in]] [[Recommender system for university degree selection]]
-- 
+- Hobbies
+- Personal interests
+- career aspirrations
+- Academic data
+- Personality type
 
 ## Related studies
 ### [[Recommender system for university degree selection]]
@@ -83,3 +88,49 @@
 -
 
 
+
+### [[CoDeRS a computing degree program recommender system using machine learning algorithms]]
+
+- Recommends computing degree programs eg data science animation, game development 
+- uses 6 stage process
+- integrate user profile (hobbits, interests, career aspirations), academic data and personality types
+- Multinomimial naive bayes applied to user profile
+- content based on academic data
+- big five inventory to personality types
+- personality matching used consime similarity
+- Evaluated by getting 20 highschool student to use the system [[CoDeRS a computing degree program recommender system using machine learning algorithms.pdf#page=1&selection=57,2,108,54| in]] [[CoDeRS a computing degree program recommender system using machine learning algorithms]]
+- data drive solution that addressed uninformed decision and lac of inofrmation (addresses mismatch) [[CoDeiRS a computing degree program recommender system using machine learning algorithms.pdf#page=2&selection=81,14,85,45|in]] [[CoDeRS a computing degree program recommender system using machine learning algorithms]]
+- solution also offers educational planning and promoted informed decision making which also support digital transformation in higher education [[CoDeRS a computing degree program recommender system using machine learning algorithms.pdf#page=2&selection=134,43,144,47|in]] [[CoDeRS a computing degree program recommender system using machine learning algorithms]]
+
+#### Structure
+- Introduction
+- Theoretical basis
+	- Degree Program choice (just discusses the kubj between degrees and factors leading to the choice)
+	- students interests, hobbies, career aspirations and personality types
+	- Recommender systems and their usuability 
+	- AI driven transformation for education
+- Software description
+	- software development
+
+#### Objectives
+- Design and develop a software application that recommends computing degree program based on various student data points (academic data, interests)
+- Evaluate the quality using systems quality dimensions in terms of user experience, usuability, reliability, users satisfaction and performance metrics (accuray, precision and recall) [[CoDeRS a computing degree program recommender system using machine learning algorithms.pdf#page=2&selection=184,1,208,22|in]] [[CoDeRS a computing degree program recommender system using machine learning algorithms]]
+
+#### model
+- Web recommender system
+- developed through 6 state prototype process model - functional and easy to use
+- Data collected by getting students to participate in a survey.
+- Multinominal naive bayes algorithm used for text classification student profiles [[CoDeRS a computing degree program recommender system using machine learning algorithms.pdf#page=5&selection=216,4,218,8|in]] [[CoDeRS a computing degree program recommender system using machine learning algorithms]]
+- Content based use to analyse  textual and academic data (grades & national assessment exam scores).
+- Grades consisted of Math, Science, English results were in ranges eg 75-79 [[CoDeRS a computing degree program recommender system using machine learning algorithms.pdf#page=5&selection=223,15,237,63|in]] [[CoDeRS a computing degree program recommender system using machine learning algorithms]]
+- Numerical academic performance indicators were transformed using rule based discretization. The continous grade values where converted into categorical representations and used as part of the feature set in content based filtering
+- Cosine similarity used in finding similarity of personality types, (big 5 personality inventory model) [[CoDeRS a computing degree program recommender system using machine learning algorithms.pdf#page=5&selection=272,0,274,15|in]] [[CoDeRS a computing degree program recommender system using machine learning algorithms]]
+- The software would recommend that users take a computing degree program if it is recommended by at least two of the algorithms.
+- Algorithms used is efficient and perform well on small to medium data sets [[CoDeRS a computing degree program recommender system using machine learning algorithms.pdf#page=6&selection=162,46,166,56|in]] [[CoDeRS a computing degree program recommender system using machine learning algorithms]]
+- 
+##### Data collection
+- uni student completed survey -> gathered aspirations, hobbites and interests
+- removed stop work and used stemming
+
+#### Limitations
+- Hybrid + Deep learning not implemented due to limitations in dataset
