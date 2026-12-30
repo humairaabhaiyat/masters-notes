@@ -134,3 +134,17 @@
 
 #### Limitations
 - Hybrid + Deep learning not implemented due to limitations in dataset
+
+
+#### Testing and evaluation
+- 20 highschhol students tested
+- ranking metrics (precisionk, recallK and NDCGK) was not used
+- Accuracy, prediction, recall was used because the recommendation was treated as a classification task (determining which degree program is approximately most suitable for a student)
+- Dataset split 70% training and 30% testing [[CoDeRS a computing degree program recommender system using machine learning algorithms.pdf#page=9&selection=18,0,20,8|in]] [[CoDeRS a computing degree program recommender system using machine learning algorithms]]
+
+#### limitations
+- Effectiveness not established on larger student populated
+- Not scaled for broader deployment  [[CoDeRS a computing degree program recommender system using machine learning algorithms.pdf#page=13&selection=29,35,43,30|in]] [[CoDeRS a computing degree program recommender system using machine learning algorithms]]
+- Include socio economics factors
+- Include more advance model hybrid and deep learning [[CoDeRS a computing degree program recommender system using machine learning algorithms.pdf#page=13&selection=144,25,157,25|in]] [[CoDeRS a computing degree program recommender system using machine learning algorithms]]
+-
